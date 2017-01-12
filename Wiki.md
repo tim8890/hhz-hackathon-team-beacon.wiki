@@ -25,6 +25,9 @@ The MVP consists of a partly implementation of the Service Design. A Controller,
 
 By using an app on a mobile device, every student of has the opportunity to get information about the temperature and humidity in room 125 of [Herman Hollerith Centre](http://www.hhz.de/home/). This will be realized by adding an Estimote beacon to the entrance door. The students activate Bluetooth on their devices, open the app and are then able to see and open the link. By clicking on the link which refers to the web interface of the sensor data the student immediately receive information about the current temperature and humidity in room 125. 
 
+Instead of equip all rooms of Herman Hollerith Centre we apply it only in room 125 for test purpose.
+
+
 # Architecture (HW & SW)
 <img src="https://raw.githubusercontent.com/tim8890/hhz-hackathon-team-beacon/master/Architecture.png" width="700">
 
