@@ -7,7 +7,10 @@ Easy maintainability, stability as well as scalability are of highest importance
 # Organization
 
 # Architecture (HW & SW)
-## picture
+<img src="https://raw.githubusercontent.com/tim8890/hhz-hackathon-team-beacon/master/Architecture.png" width="700">
+
+
+
 ## explanation
 - Nodes -> Children Nodes
 
@@ -96,7 +99,7 @@ wget -Nnv https://raw.githubusercontent.com/home-assistant/fabric-home-assistant
 - Type `exit` to logout the hass user and return to the pi user. The home-assistant service can be restarted via `sudo service 
 home-assistant restart` as pi user or the Services menu of Home-Assistant.
 
-## beacons
+## Beacons
 
 ### Onyx Beacon
 
