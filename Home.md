@@ -30,6 +30,9 @@
 - Download the Estimote app on mobile device and activate bluetooth.
 - Configure the Beacons with the URL. 
 
+####CONCLUSION:
+- If you consider buying beacons, we recommend to buy the Estimonte because the usability and configuration is much easier. 
+
 #### Service discovery using Beacons
 
 - Due to the missing functionality of Onyx Beacon App on Android devices and to be independent from Onyx beacons we were looking for an alternative app. Several apps were considered:
