@@ -48,6 +48,9 @@ The user have the possibility to get the actual informations (temperature, humid
 
 
 # MVP
+We install a Controller a radio module a Gateway with a radio module and a radio module with an air- and humidity sensor in room 125 of Herman-Hollerith-Zentrum. The sensor data can be viewed via a web interface. 
+
+By using an app on a mobile device, every student of the Herman-Hollerith-Zentrum has the opportunity to get information about the temperature and humidity in room 125 of Herman-Hollerith-Zentrum. This will be realized by adding a beacon to the entrance door. The student activates Bluetooth, opens the app and now sees the active beacon which refers to a link. By clicking on the link which refers to the web interface of the sensor data the student immediately gets information about the actual temperature and humidity in room 125. 
 
 # Implementation
 ## Development process
