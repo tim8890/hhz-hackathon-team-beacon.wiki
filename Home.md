@@ -11,7 +11,7 @@
 
 ## beacons
 
-### Onyx beacon
+### Onyx Beacon
 
 #### Configuration of Onyx Beacons
 
@@ -29,6 +29,9 @@
 - Registration on estimote.com to buy Estimote Beacons (the ownership rights are automatically assigned to the purchaser).
 - Download the Estimote app on mobile device and activate bluetooth.
 - Configure the Beacons by adding the URL. 
+
+#### Self-Development
+- 
 
 #### Conclusion:
 - If you consider buying beacons, we recommend to buy the Estimote Beacons because the usability and configuration is much easier. 
@@ -57,6 +60,20 @@ Onyx Beacon
 
 estimote
 - Beacons can be found on both operating systems, but the link provided by the beacon is not clickable. App is intended as a configuration tool for the beacons and not for service discovery.
+
+# Ideas (not implemented)
+
+## Self-Development (App) 
+Pro: 
+- Independency
+- Implementation of complex use-cases possible 
+Contra: 
+- Costs
+- High-effort to develop and maintain the application
+- Beacons might dissapper from the market
+- Implemetation with other apps works
+Conclusion: 
+- No need for a self-developed app
 
 # Presentation
 
