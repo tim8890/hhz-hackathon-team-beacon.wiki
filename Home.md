@@ -30,7 +30,7 @@
 - Download the Estimote app on mobile device and activate bluetooth.
 - Configure the Beacons by adding the URL. 
 
-####CONCLUSION:
+#### Conclusion:
 - If you consider buying beacons, we recommend to buy the Estimote Beacons because the usability and configuration is much easier. 
 
 #### Service discovery using Beacons
