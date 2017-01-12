@@ -19,23 +19,23 @@ All tasks were carried out in one office with all team members present working f
 # Architecture (HW & SW)
 <img src="https://raw.githubusercontent.com/tim8890/hhz-hackathon-team-beacon/master/Architecture.png" width="700">
 
-
-
 ## Explanation
-Our sensor network is built upon the MySensors open source platform following an **Internet-of-Your-Things** (IoYT) paradigm where sensor data is kept private in the first instance. The network topology consists of four elements: Sensor Node, Gateway, Repeater node and Controller. Sensor nodes send their information to a Gateway which then forwards it to a Controller. The communication is bidirectional - in case actors are controlled. Additionally Repeater nodes can be used to extend the sensor network. The continuous data exchange is rendered possible by using radio modules. 
+Our sensor network is built upon the MySensors open source platform following an **Internet-of-Your-Things** (IoYT) paradigm where sensor data is kept private in the first instance. The network topology consists of four elements: **Sensor node**, **Gateway**, **Repeater node** and **Controller**. Sensor nodes send their information to a Gateway which then forwards it to a Controller. The communication is bidirectional - in case actors are controlled. Additionally Repeater nodes can be used to extend the sensor network. The continuous data exchange is rendered possible by using radio modules. 
 
 Each node has an unique sensorId that it used to address it. This sensorId can either be assigned in the sketch or later by the Controller. When booting up a sensor, it will send out a 'Find-Me'-Message in order to be discovered by the Gateway (always sensorId 0). It will connect to the nearest Gateway or Repeater node and repeat this procedure if the connection is lost - making it self-healable.
 
 Further every sensor has child-sensor nodes that are determined in the sensor sketch. For example there is a sensor (`sensor.hhz_1_X`) with sensorId **1** measuring temperature and humidity. These measurements are carried out by its child-sensor nodes, e.g. **0** for temperature (`sensor.hhz_1_0`) and **1** for humidity (`sensor.hhz_1_1`).
 
+Access to the Controller's web interface is provided via the Beacon's Eddystone URL.
+
 A list of hardware and software used in this projects is shown in the following.
 
 ## Used hardware
-- Raspberry Pi 3
-- Arduino Nano
-- Radio module NRF24L01+
-- Air/Humidity sensor DHT-22
-- Onyx Beacon
+- **Controller**: Raspberry Pi 3 running Home-Assistant
+- **Gateway and Sensors**: Arduino Nano
+- **Radio module**: NRF24L01+
+- **Air/Humidity sensor**: DHT-22
+- **Beacons**: Estimote Beacon
 
 
 # Service Design
