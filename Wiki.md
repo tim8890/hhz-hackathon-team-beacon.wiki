@@ -8,6 +8,8 @@ A sensor network as part of an IoT architecture should be implemented and beacon
 
 Easy maintainability, stability as well as scalability are of highest importance.
 
+# Comment: add rules, future scenaries, alarms, LEDs indications high values etc.
+
 # Organization
 The team consisted of the following team members:
 
