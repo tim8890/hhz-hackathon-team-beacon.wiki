@@ -31,8 +31,8 @@ Access to the Controller's web interface is provided via the Beacon's Eddystone 
 A list of hardware and software used in this projects is shown in the following.
 
 ## Used hardware
-- **Controller**: Raspberry Pi 3 running Home-Assistant
-- **Gateway and Sensors**: Arduino Nano
+- **Controller**: Raspberry Pi 3 running Home-Assistant (0.35.3) on Raspbian Jessie Lite (Kernel 4.4)
+- **Gateway and Sensors**: Arduino Nano (xcsource clone)
 - **Radio module**: NRF24L01+
 - **Air/Humidity sensor**: DHT-22
 - **Beacons**: Estimote Beacon
