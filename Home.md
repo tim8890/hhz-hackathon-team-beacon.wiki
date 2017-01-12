@@ -11,7 +11,7 @@ Easy maintainability, stability as well as scalability are of highest importance
 
 
 
-## explanation
+## Explanation
 - Nodes -> Children Nodes
 
 
