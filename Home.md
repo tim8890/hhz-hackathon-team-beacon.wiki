@@ -17,13 +17,18 @@
 
 - Registration for the 'beacon management CMS' on the website connect.onyxbeacon.com.
 - Add a new 'iBeacon' with major and minor numbers which can be found on the beacon.
-- Download the onyx beacon app on mobile device and activate bluetooth.
-- Update the firmware on the onyx beacon in order to support eddystone protocol using the onyx beacon app (at least         version 4.0.5).
+- Download the Onyx Beacon app on mobile device and activate bluetooth.
+- Update the firmware on the Onyx Beacon in order to support Eddystone protocol using the Onyx Beacon app (at least         version 4.0.5).
 - **Issue**: Android version exists, but only offers limited functionalities. Currently, it is not possible to configure Onyx Beacons or update the firmware.
 - Change protocol from 'iBeacon' to 'Eddystone URL'. Make sure that protocol actually changed to 'Eddystone' and not reverted back to 'iBeacon'.
 - **Issue:** Several retries were needed in order to change the protocol. App seems to be buggy.
 - Insert the URL which refers to the mysensors platform in the field 'URL'.
 - **Issue:** URL must start with 'https:' and must not contain more than 17 characters. We used a link shortener.
+
+#### Configuration of Eddystone Beacons
+- Registration on estimote.com to buy Estimote Beacons (the ownership rights are automatically assigned to the purchaser).
+- Download the Estimote app on mobile device and activate bluetooth.
+- Configure the Beacons with the URL. 
 
 #### Service discovery using Beacons
 
