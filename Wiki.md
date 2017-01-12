@@ -5,6 +5,16 @@ A sensor network as part of an IoT architecture should be implemented and beacon
 Easy maintainability, stability as well as scalability are of highest importance. 
 
 # Organization
+The team consisted of the following team members:
+
+* Martin Kinitzki
+* Lara Rall
+* Stefan Trieflinger
+* Tim Wilke
+
+Martin Kinitzki acted as a lead architect for the development of the sensor network due to his experience with MySensors platform. The other team members focused on the beacon technology. However, most tasks were carried out by the whole team and only minor subtasks were executed by individual team members. For example, during setup of the sensor network many small taks had to be done (e.g. installing OS on Raspberry Pi, soldering of the pins to Arduino mini, setup of router, etc.). We simply managed these tasks by acclamation.
+
+All tasks were carried out in one office with all team members present working face-to-face. This enabled us to discuss problems find solutions without any delays.
 
 # Architecture (HW & SW)
 <img src="https://raw.githubusercontent.com/tim8890/hhz-hackathon-team-beacon/master/Architecture.png" width="700">
