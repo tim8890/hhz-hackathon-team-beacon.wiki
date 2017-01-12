@@ -12,8 +12,13 @@ Easy maintainability, stability as well as scalability are of highest importance
 
 
 ## Explanation
-- Nodes -> Children Nodes
+Our sensor network is built upon the MySensors open source platform following an **Internet-of-Your-Things** (IoYT) paradigm where sensor data is kept private in the first instance. The network topology consists of four elements: Sensor Node, Gateway, Repeater node and Controller. Sensor nodes send their information to a Gateway which then forwards it to a Controller. The communication is bidirectional - in case actors are controlled. Additionally Repeater nodes can be used to extend the sensor network. The continuous data exchange is rendered possible by using radio modules. 
 
+Each node has an unique sensorId that it used to address it. This sensorId can either be assigned in the sketch or later by the Controller. When booting up a sensor, it will send out a 'Find-Me'-Message in order to be discovered by the Gateway (always sensorId 0). It will connect to the nearest Gateway or Repeater node and repeat this procedure if the connection is lost - making it self-healable.
+
+Further every sensor has child-sensor nodes that are determined in the sensor sketch. For example there is a sensor 'sensor.hhz_**1**_X' with sensorId 1 measuring temperature and humidity. These measurements are carried out by its child-sensor nodes, e.g. 0 for temperature (sensor.hhz_1_**0**) and 1 for humidity (sensor.hhz_1_**1**).
+
+A list of hardware and software used in this projects is shown in the following.
 
 ## Used hardware
 - Raspberry Pi 3
