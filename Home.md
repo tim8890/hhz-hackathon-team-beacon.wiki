@@ -36,7 +36,7 @@ Google Chrome
 - For Android devices, physical web needs to be activated in privacy settings. Furthermore, a 
 - **Issue:** 
 
-
+https://developers.google.com/web/updates/2015/07/interact-with-ble-devices-on-the-web
 
 
 
