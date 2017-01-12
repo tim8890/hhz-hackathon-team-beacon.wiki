@@ -2,13 +2,11 @@
 
 A service utilizing beacon technology providing additional value for students and lecturers at [Herman Hollerith Centre](http://www.hhz.de/home/) shall be designed and a MVP implemented.
 
-_A sensor network as part of an IoT architecture should be implemented and beacons be deployed in order to provide access to the sensor data. The rooms at [Herman Hollerith Centre](http://www.hhz.de/home/) shall be equipped with sensors measuring values like temperature, humidity and CO2 in order to assure an optimal climatic environment for students and lecturers. The sensor data of distinct areas can be viewed via a web interface. The access to the web interface will be provided by BLE beacons that have Eddystone URL enabled.
-
-Easy maintainability, stability as well as scalability are of highest importance._
-
 # Service Design
 
-The user have the possibility to get the actual informations (temperature, humidity) regarding the excisting rooms by using our service. For applying this szenario, the user requires an app, which it is find in the Google Play- and Apple Store. As service discovery were beacons integrated, in which the URL from our service is configurate The app provides this URL to the user. By clicking the URl the user gets access to the actual informations about the different rooms at the HHZ. 
+A sensor network as part of an IoT architecture should be implemented and beacons be deployed in order to provide access to the sensor data. The rooms at [Herman Hollerith Centre](http://www.hhz.de/home/) shall be equipped with sensors measuring values like temperature, humidity and CO2 in order to assure an optimal climatic environment for students and lecturers. The sensor data of distinct areas can be viewed via a web interface. The access to the web interface will be provided by BLE beacons that have Eddystone URL enabled.
+
+Easy maintainability, stability as well as scalability are of highest importance.
 
 # Organization
 The team consisted of the following team members:
@@ -23,9 +21,9 @@ Martin Kinitzki acted as a lead architect for the development of the sensor netw
 All tasks were carried out in one office with all team members present working face-to-face. This enabled us to discuss problems and find solutions without any delays.
 
 # MVP
-We install a Controller a radio module a Gateway with a radio module and a radio module with an air- and humidity sensor in room 125 of Herman-Hollerith-Zentrum. The sensor data can be viewed via a web interface. 
+The MVP consists of a partly implementation of the Service Design. A Controller, a Gateway as well as a Sensor node measuring temperature and humidity in room 125 are installed at [Herman Hollerith Centre](http://www.hhz.de/home/). The sensor data can be viewed via a web interface accessed through Eddystone URL of an Estimote beacon. 
 
-By using an app on a mobile device, every student of the Herman-Hollerith-Zentrum has the opportunity to get information about the temperature and humidity in room 125 of Herman-Hollerith-Zentrum. This will be realized by adding a beacon to the entrance door. The student activates Bluetooth, opens the app and now sees the active beacon which refers to a link. By clicking on the link which refers to the web interface of the sensor data the student immediately gets information about the actual temperature and humidity in room 125. 
+By using an app on a mobile device, every student of has the opportunity to get information about the temperature and humidity in room 125 of [Herman Hollerith Centre](http://www.hhz.de/home/). This will be realized by adding an Estimote beacon to the entrance door. The students activate Bluetooth on their devices, open the app and are then able to see and open the link. By clicking on the link which refers to the web interface of the sensor data the student immediately receive information about the current temperature and humidity in room 125. 
 
 # Architecture (HW & SW)
 <img src="https://raw.githubusercontent.com/tim8890/hhz-hackathon-team-beacon/master/Architecture.png" width="700">
