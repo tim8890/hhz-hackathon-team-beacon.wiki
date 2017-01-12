@@ -28,10 +28,10 @@
 #### Configuration of Eddystone Beacons
 - Registration on estimote.com to buy Estimote Beacons (the ownership rights are automatically assigned to the purchaser).
 - Download the Estimote app on mobile device and activate bluetooth.
-- Configure the Beacons with the URL. 
+- Configure the Beacons by adding the URL. 
 
 ####CONCLUSION:
-- If you consider buying beacons, we recommend to buy the Estimonte because the usability and configuration is much easier. 
+- If you consider buying beacons, we recommend to buy the Estimote Beacons because the usability and configuration is much easier. 
 
 #### Service discovery using Beacons
 
