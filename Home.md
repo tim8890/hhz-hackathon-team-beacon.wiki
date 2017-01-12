@@ -30,9 +30,6 @@
 - Download the Estimote app on mobile device and activate bluetooth.
 - Configure the Beacons by adding the URL. 
 
-#### Self-Development
-- 
-
 #### Conclusion:
 - If you consider buying beacons, we recommend to buy the Estimote Beacons because the usability and configuration is much easier. 
 
@@ -67,11 +64,13 @@ estimote
 Pro: 
 - Independency
 - Implementation of complex use-cases possible 
+
 Contra: 
 - Costs
 - High-effort to develop and maintain the application
 - Beacons might dissapper from the market
 - Implemetation with other apps works
+
 Conclusion: 
 - No need for a self-developed app
 
