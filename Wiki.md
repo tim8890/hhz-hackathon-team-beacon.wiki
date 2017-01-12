@@ -12,9 +12,9 @@ The team consisted of the following team members:
 * Stefan Trieflinger
 * Tim Wilke
 
-Martin Kinitzki acted as a lead architect for the development of the sensor network due to his experience with MySensors platform. The other team members focused on the beacon technology. However, most tasks were carried out by the whole team and only minor subtasks were executed by individual team members. For example, during setup of the sensor network many small taks had to be done (e.g. installing OS on Raspberry Pi, soldering of the pins to Arduino mini, setup of router, etc.). We simply managed these tasks by acclamation.
+Martin Kinitzki acted as a lead architect for the development of the sensor network due to his experience with MySensors platform. The other team members focused on the beacon technology. However, most tasks were carried out by the whole team and only minor subtasks were executed by individual team members. For example, during setup of the sensor network many small tasks emerged (e.g. installing OS on Raspberry Pi, soldering of the pins to Arduino Nano, setup of router etc.). We simply managed these tasks by acclamation.
 
-All tasks were carried out in one office with all team members present working face-to-face. This enabled us to discuss problems find solutions without any delays.
+All tasks were carried out in one office with all team members present working face-to-face. This enabled us to discuss problems and find solutions without any delays.
 
 # Architecture (HW & SW)
 <img src="https://raw.githubusercontent.com/tim8890/hhz-hackathon-team-beacon/master/Architecture.png" width="700">
@@ -22,7 +22,7 @@ All tasks were carried out in one office with all team members present working f
 ## Explanation
 Our sensor network is built upon the MySensors open source platform following an **Internet-of-Your-Things** (IoYT) paradigm where sensor data is kept private in the first instance. The network topology consists of four elements: **Sensor node**, **Gateway**, **Repeater node** and **Controller**. Sensor nodes send their information to a Gateway which then forwards it to a Controller. The communication is bidirectional - in case actors are controlled. Additionally Repeater nodes can be used to extend the sensor network. The continuous data exchange is rendered possible by using radio modules. 
 
-Each node has an unique sensorId that it used to address it. This sensorId can either be assigned in the sketch or later by the Controller. When booting up a sensor, it will send out a 'Find-Me'-Message in order to be discovered by the Gateway (always sensorId 0). It will connect to the nearest Gateway or Repeater node and repeat this procedure if the connection is lost - making it self-healable.
+Each node has a unique sensorId that it used to address it. This sensorId can either be assigned in the sketch or later by the Controller. When booting up a sensor, it will send out a 'Find-Me'-Message in order to be discovered by the Gateway (always sensorId 0). It will connect to the nearest Gateway or Repeater node and repeat this procedure if the connection is lost - making it self-healable.
 
 Further every sensor has child-sensor nodes that are determined in the sensor sketch. For example there is a sensor (`sensor.hhz_1_X`) with sensorId **1** measuring temperature and humidity. These measurements are carried out by its child-sensor nodes, e.g. **0** for temperature (`sensor.hhz_1_0`) and **1** for humidity (`sensor.hhz_1_1`).
 
