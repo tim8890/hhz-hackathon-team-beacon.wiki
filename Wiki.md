@@ -25,6 +25,13 @@ Easy maintainability, stability as well as scalability are of highest importance
 
 # Service Design
 
+The user have the possibility to get the actual informations (temperature, humidity) regarding the excisting rooms by using our service. For applying this szenario, the user requires an app, which it is find in the Google Play- and Apple Store. The beacons are used as service discovery, in which the URL from our service is configurate. The app provides this URL to the user. By clicking the URl the user gets access to the actual informations about the different rooms at the hhz. 
+
+
+
+
+
+
 # MVP
 
 # Implementation
