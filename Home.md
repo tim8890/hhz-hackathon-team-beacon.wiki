@@ -29,14 +29,23 @@
 
 - Due to the missing functionality of Onyx Beacon App on Android devices and to be independent from Onyx beacons we were looking for an alternative app. Several apps were considererd:
 
-PHY.net
-- **Issue:** Beacons could not be found both on Android and iOS devices.
 
 Google Chrome
-- For Android devices, physical web needs to be activated in privacy settings. Furthermore, a 
+- For Android devices, physical web needs to be activated in privacy settings. Furthermore, a web-bluetooth needs to be activated at [chrome://flags/#enable-web-bluetooth](chrome://flags/#enable-web-bluetooth).
 - **Issue:** 
+- **Issue:** Beacons could not be found on iOS devices.
 
-https://developers.google.com/web/updates/2015/07/interact-with-ble-devices-on-the-web
+PHY.net
+- **Issue:** Beacons could not be found neither on Android nor iOS devices.
+
+Physical Web
+- Works great on iOS devices but beacons could not be found on Android devices.
+
+BeaconScanner
+- Works great on Android devices. No app available for iOS devices, though.
+
+Onyx Beacon
+- Beacons can be found on both operating systems, but the link provided by the beacon is not clickable.
 
 
 
