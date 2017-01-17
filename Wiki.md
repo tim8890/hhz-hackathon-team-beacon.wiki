@@ -153,27 +153,31 @@ In our first approach we used Onyx beacons for service discovery but later we fo
 - Due to the missing functionality of Onyx beacon app on Android devices and to be independent from Onyx beacons we were looking for an alternative app. Several apps were considered:
 
 Onyx beacon
-- Beacons can be found on both operating systems, but the link provided by the beacon is not clickable. App is intended as a configuration tool for the beacons and not for service discovery.
+- Beacons can be found on both operating systems.
+- **Issue:** The link provided by the beacon is not clickable. App is intended as a configuration tool for the beacons and not for service discovery.
 
 Estimote
-- Beacons can be found on both operating systems, but the link provided by the beacon is not clickable. App is intended as a configuration tool for the beacons and not for service discovery.
+- Beacons can be found on both operating systems.
+- **Issue:** The link provided by the beacon is not clickable. App is intended as a configuration tool for the beacons and not for service discovery.
+
+Physical Web
+- Works great on iOS devices.
+- **Issue:** Beacons could not be found on Android devices.
 
 Google Chrome
 - For Android devices, physical web needs to be activated in privacy settings. Furthermore, a web-bluetooth needs to be activated at [chrome://flags/#enable-web-bluetooth](chrome://flags/#enable-web-bluetooth). Beacons can then be found at [chrome://physical-web](chrome://physical-web) on Android devices.
 - **Issue:** Beacons could not be found on iOS devices.
 
-PHY.net
-- **Issue:** Beacons could neither be found on Android nor iOS devices.
-
-Physical Web
-- Works great on iOS devices 
-- **Issue:** Beacons could not be found on Android devices.
-
 BeaconScanner
 - Works great on Android devices.
 - **Issue:** No app available for iOS devices.
 
+PHY.net
+- Doesn't work on both operating systems.
+- **Issue:** Beacons could neither be found on Android nor iOS devices.
 
+#### Conclusion
+- We recommend to use Physical Web on iOS devices and BeaconScanner on Android devices based on our experiences with the apps.
 
 # Ideas (not implemented)
 
