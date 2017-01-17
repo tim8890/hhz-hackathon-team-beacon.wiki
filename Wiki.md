@@ -23,10 +23,9 @@ All tasks were carried out in one office with all team members present working f
 # MVP
 The MVP consists of a partly implementation of the Service Design. A Controller, a Gateway as well as a Sensor node measuring temperature and humidity in room 125 are installed at [Herman Hollerith Centre](http://www.hhz.de/home/). The sensor data can be viewed via a web interface accessed through Eddystone URL of an Estimote beacon. 
 
-By using an app on a mobile device, every student of has the opportunity to get information about the temperature and humidity in room 125 of [Herman Hollerith Centre](http://www.hhz.de/home/). This will be realized by adding an Estimote beacon to the entrance door. The students activate Bluetooth on their devices, open the app and are then able to see and open the link. By clicking on the link which refers to the web interface of the sensor data the student immediately receive information about the current temperature and humidity in room 125. 
+By using an app on a mobile device, every student and lecturer has the opportunity to get information about the temperature and humidity in room 125 of [Herman Hollerith Centre](http://www.hhz.de/home/). This is realized by adding an Estimote beacon to the entrance door. The students activate Bluetooth on their devices, open the app and are then able to see and open the link. By clicking on the link which refers to the web interface of the sensor data the user immediately receives information about the current temperature and humidity in room 125. 
 
-Instead of equip all rooms of Herman Hollerith Centre we apply it only in room 125 for test purpose.
-
+Instead of equipping all rooms of Herman Hollerith Centre we apply it in room 125 for MVP.
 
 # Architecture (HW & SW)
 <img src="https://raw.githubusercontent.com/tim8890/hhz-hackathon-team-beacon/master/Architecture.png" width="700">
@@ -34,7 +33,7 @@ Instead of equip all rooms of Herman Hollerith Centre we apply it only in room 1
 ## Explanation
 Our sensor network is built upon the MySensors open source platform following an **Internet-of-Your-Things** (IoYT) paradigm where sensor data is kept private in the first instance. The network topology consists of four elements: **Sensor node**, **Gateway**, **Repeater node** and **Controller**. Sensor nodes send their information to a Gateway which then forwards it to a Controller. The communication is bidirectional - in case actors are controlled. Additionally Repeater nodes can be used to extend the sensor network. The continuous data exchange is rendered possible by using radio modules. 
 
-Each node has a unique sensorId that it used to address it. This sensorId can either be assigned in the sketch or later by the Controller. When booting up a sensor, it will send out a 'Find-Me'-Message in order to be discovered by the Gateway (always sensorId 0). It will connect to the nearest Gateway or Repeater node and repeat this procedure if the connection is lost - making it self-healable.
+Each node has a unique sensorId that is used to address it. This sensorId can either be assigned in the sketch or later by the Controller. When booting up a sensor, it will send out a 'Find-Me'-Message in order to be discovered by the Gateway (always sensorId 0). It connects to the nearest Gateway or Repeater node and repeats this procedure if the connection is lost - making it self-healable.
 
 Further every sensor has child-sensor nodes that are determined in the sensor sketch. For example there is a sensor (`sensor.hhz_1_X`) with sensorId **1** measuring temperature and humidity. These measurements are carried out by its child-sensor nodes, e.g. **0** for temperature (`sensor.hhz_1_0`) and **1** for humidity (`sensor.hhz_1_1`).
 
