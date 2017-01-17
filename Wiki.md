@@ -124,7 +124,7 @@ home-assistant restart` as pi user or via the Services menu of Home-Assistant.
 
 ## Beacons
 
-In our first approach we used Onyx Beacons for service discovery but later we found out that implementing Estimote beacons is much easier. Although both beacons support the Eddystone protocol, Android users were only able to find Onyx beacons using the official Onyx beacon app. However, for Android users it is not possible to configure the beacons or update the firmware.
+In our first approach we used Onyx beacons for service discovery but later we found out that implementing Estimote beacons is much easier. Although both beacons support the Eddystone protocol, Android users were only able to find Onyx beacons using the official Onyx beacon app. However, for Android users it is not possible to configure the beacons or update the firmware.
 
 ### Onyx beacon
 
@@ -140,15 +140,15 @@ In our first approach we used Onyx Beacons for service discovery but later we fo
 - Insert the URL which refers to the mysensors platform in the field 'URL'.
 - **Issue:** URL must start with 'https:' and must not contain more than 17 characters. We used a link shortener.
 
-#### Configuration of Estimote Beacons
+#### Configuration of Estimote beacons
 - Register on estimote.com to buy Estimote beacons (the ownership rights are automatically assigned to the purchaser).
 - Download the Estimote app on mobile device and activate bluetooth.
 - Configure the beacons by adding the URL. 
 
 #### Conclusion
-- If you consider buying beacons, we recommend to buy the Estimote Beacons because the usability and configuration is much easier. Furthermore, Estimote beacons are working with Android and iOS devices.
+- If you consider buying beacons, we recommend to buy the Estimote beacons because the usability and configuration is much easier. Furthermore, Estimote beacons are working with Android and iOS devices.
 
-#### Service discovery using Beacons
+#### Service discovery using beacons
 
 - Due to the missing functionality of Onyx beacon App on Android devices and to be independent from Onyx beacons we were looking for an alternative app. Several apps were considered:
 
