@@ -124,7 +124,7 @@ home-assistant restart` as pi user or via the Services menu of Home-Assistant.
 
 ## Beacons
 
-In our first approach we used Onyx beacons for service discovery but later we found out that implementing Estimote beacons is much easier. Although both beacons support the Eddystone protocol, Android users were only able to find Onyx beacons using the official Onyx beacon app. However, for Android users it is not possible to configure the beacons or update the firmware.
+In our first approach we used Onyx beacons for service discovery but later we found out that implementing Estimote beacons is much easier. Although both beacons support the Eddystone protocol, Android users were only able to find Onyx beacons using the official Onyx beacon app and Google Chrome. However, for Android users it is not possible to configure the beacons or update the firmware.
 
 ### Onyx beacon
 
@@ -152,6 +152,12 @@ In our first approach we used Onyx beacons for service discovery but later we fo
 
 - Due to the missing functionality of Onyx beacon app on Android devices and to be independent from Onyx beacons we were looking for an alternative app. Several apps were considered:
 
+Onyx beacon
+- Beacons can be found on both operating systems, but the link provided by the beacon is not clickable. App is intended as a configuration tool for the beacons and not for service discovery.
+
+Estimote
+- Beacons can be found on both operating systems, but the link provided by the beacon is not clickable. App is intended as a configuration tool for the beacons and not for service discovery.
+
 Google Chrome
 - For Android devices, physical web needs to be activated in privacy settings. Furthermore, a web-bluetooth needs to be activated at [chrome://flags/#enable-web-bluetooth](chrome://flags/#enable-web-bluetooth). Beacons can then be found at [chrome://physical-web](chrome://physical-web) on Android devices.
 - **Issue:** Beacons could not be found on iOS devices.
@@ -167,11 +173,7 @@ BeaconScanner
 - Works great on Android devices.
 - **Issue:** No app available for iOS devices.
 
-Onyx beacon
-- Beacons can be found on both operating systems, but the link provided by the beacon is not clickable. App is intended as a configuration tool for the beacons and not for service discovery.
 
-estimote
-- Beacons can be found on both operating systems, but the link provided by the beacon is not clickable. App is intended as a configuration tool for the beacons and not for service discovery.
 
 # Ideas (not implemented)
 
