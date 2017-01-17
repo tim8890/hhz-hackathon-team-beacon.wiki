@@ -106,7 +106,7 @@ wget -Nnv https://raw.githubusercontent.com/home-assistant/fabric-home-assistant
 
 **Issue:** With the wrong baudrate configured, an error like `mysensors.mysensors: Error decoding message from gateway, probably received bad byte.` might occur. It has to be ensured that the baudrate set up in the Arduino sketch matches the baudrate configured in the MySensors section of Home-Assistant. 
 
-## General commands
+### General commands
 - Change to homeassistant user:
 
 `sudo su -s /bin/bash homeassistant`
@@ -122,13 +122,11 @@ wget -Nnv https://raw.githubusercontent.com/home-assistant/fabric-home-assistant
 - Type `exit` to logout the homeassistant user and return to the pi user. The home-assistant service can be restarted via `sudo service 
 home-assistant restart` as pi user or via the Services menu of Home-Assistant.
 
-## Beacons
+## Configuration of beacons
 
 In our first approach we used Onyx beacons for service discovery but later we found out that implementing Estimote beacons is much easier. Although both beacons support the Eddystone protocol, Android users were only able to find Onyx beacons using the official Onyx beacon app and Google Chrome. However, for Android users it is not possible to configure the beacons or update the firmware.
 
-### Onyx beacon
-
-#### Configuration of Onyx beacons
+### Configuration of Onyx beacons
 
 - Register on the website connect.onyxbeacon.com.
 - Add a new 'iBeacon' with major and minor numbers which can be found on the beacon.
@@ -140,15 +138,15 @@ In our first approach we used Onyx beacons for service discovery but later we fo
 - Insert the URL which refers to the mysensors platform in the field 'URL'.
 - **Issue:** URL must start with 'https:' and must not contain more than 17 characters. We used a link shortener.
 
-#### Configuration of Estimote beacons
+### Configuration of Estimote beacons
 - Register on estimote.com to buy Estimote beacons (the ownership rights are automatically assigned to the purchaser).
 - Download the Estimote app on mobile device and activate bluetooth.
 - Configure the beacons by adding the URL. 
 
-#### Conclusion
+### Conclusion
 - If you consider buying beacons, we recommend to buy the Estimote beacons because the usability and configuration is much easier. Furthermore, Estimote beacons are working with Android and iOS devices.
 
-#### Service discovery using beacons
+### Service discovery using beacons
 
 - Due to the missing functionality of Onyx beacon app on Android devices and to be independent from Onyx beacons we were looking for an alternative app. Several apps were considered:
 
@@ -176,7 +174,7 @@ PHY.net
 - Doesn't work on both operating systems.
 - **Issue:** Beacons could neither be found on Android nor iOS devices.
 
-#### Conclusion
+### Conclusion
 - We recommend to use Physical Web on iOS devices and BeaconScanner on Android devices based on our experiences with the apps.
 
 # Ideas (not implemented)
