@@ -203,3 +203,4 @@ Instead of using existing apps, it is possible to build custom apps if special r
 
 ## Value Proposition
 
+![Value Proposition Canvas](https://raw.githubusercontent.com/tim8890/hhz-hackathon-team-beacon/master/Value%20Proposition%20Canvas.PNG)
