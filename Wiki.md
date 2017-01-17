@@ -6,9 +6,7 @@ A service utilizing beacon technology providing additional value for students an
 
 A sensor network as part of an IoT architecture should be implemented and beacons be deployed in order to provide access to the sensor data. The rooms at [Herman Hollerith Centre](http://www.hhz.de/home/) shall be equipped with sensors measuring values like temperature, humidity and CO2 in order to assure an optimal climatic environment for students and lecturers. The sensor data of distinct areas can be viewed via a web interface. The access to the web interface will be provided by BLE beacons that have Eddystone URL enabled.
 
-Easy maintainability, stability as well as scalability are of highest importance.
-
-# Comment: add rules, future scenaries, alarms, LEDs indications high values etc.
+Easy maintainability, stability as well as scalability are of highest importance. The system can be extended by further components as well as automation rules triggering the actors upon sensor events or sending notifications.
 
 # Organization
 The team consisted of the following team members:
