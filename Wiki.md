@@ -37,7 +37,7 @@ Each node has a unique sensorId that is used to address it. This sensorId can ei
 
 Further every sensor has child-sensor nodes that are determined in the sensor sketch. For example there is a sensor (`sensor.hhz_1_X`) with sensorId **1** measuring temperature and humidity. These measurements are carried out by its child-sensor nodes, e.g. **0** for temperature (`sensor.hhz_1_0`) and **1** for humidity (`sensor.hhz_1_1`).
 
-Access to the Controller's web interface is provided via the Beacon's Eddystone URL.
+Access to the Controller's web interface is provided via the beacon's Eddystone URL.
 
 A list of hardware and software used in this projects is shown in the following.
 
@@ -46,7 +46,7 @@ A list of hardware and software used in this projects is shown in the following.
 - **Gateway and Sensors**: Arduino Nano (xcsource clone)
 - **Radio module**: NRF24L01+
 - **Air/Humidity sensor**: DHT-22
-- **Beacons**: Estimote Beacon
+- **Beacons**: Estimote beacon
 
 # Implementation
 ## Development process
@@ -124,33 +124,33 @@ home-assistant restart` as pi user or via the Services menu of Home-Assistant.
 
 ## Beacons
 
-In our first approach we used Onyx Beacons for service discovery but later we found out that implementing Estimote beacons is much easier. Although both beacons support the Eddystone protocol, Android users were only able to find Onyx beacons using the official Onyx beacon app.
+In our first approach we used Onyx Beacons for service discovery but later we found out that implementing Estimote beacons is much easier. Although both beacons support the Eddystone protocol, Android users were only able to find Onyx beacons using the official Onyx beacon app. However, for Android users it is not possible to configure the beacons or update the firmware.
 
-### Onyx Beacon
+### Onyx beacon
 
-#### Configuration of Onyx Beacons
+#### Configuration of Onyx beacons
 
 - Register on the website connect.onyxbeacon.com.
 - Add a new 'iBeacon' with major and minor numbers which can be found on the beacon.
-- Download the Onyx Beacon app on mobile device and activate bluetooth.
-- Update the firmware on the Onyx Beacon in order to support Eddystone protocol using the Onyx Beacon app (at least         version 4.0.5).
-- **Issue**: Android version exists, but only offers limited functionalities. Currently, it is not possible to configure Onyx Beacons or update the firmware.
+- Download the Onyx beacon app on mobile device and activate bluetooth.
+- Update the firmware on the Onyx beacon in order to support Eddystone protocol using the Onyx beacon app (at least         version 4.0.5).
+- **Issue**: Android version exists, but only offers limited functionalities. Currently, it is not possible to configure Onyx beacons or update the firmware.
 - Change protocol from 'iBeacon' to 'Eddystone URL'. Make sure that protocol actually changed to 'Eddystone' and not reverted back to 'iBeacon'.
 - **Issue:** Several retries were needed in order to change the protocol. App seems to be buggy.
 - Insert the URL which refers to the mysensors platform in the field 'URL'.
 - **Issue:** URL must start with 'https:' and must not contain more than 17 characters. We used a link shortener.
 
-#### Configuration of Eddystone Beacons
-- Registration on estimote.com to buy Estimote Beacons (the ownership rights are automatically assigned to the purchaser).
+#### Configuration of Estimote Beacons
+- Register on estimote.com to buy Estimote beacons (the ownership rights are automatically assigned to the purchaser).
 - Download the Estimote app on mobile device and activate bluetooth.
-- Configure the Beacons by adding the URL. 
+- Configure the beacons by adding the URL. 
 
-#### Conclusion:
-- If you consider buying beacons, we recommend to buy the Estimote Beacons because the usability and configuration is much easier. 
+#### Conclusion
+- If you consider buying beacons, we recommend to buy the Estimote Beacons because the usability and configuration is much easier. Furthermore, Estimote beacons are working with Android and iOS devices.
 
 #### Service discovery using Beacons
 
-- Due to the missing functionality of Onyx Beacon App on Android devices and to be independent from Onyx beacons we were looking for an alternative app. Several apps were considered:
+- Due to the missing functionality of Onyx beacon App on Android devices and to be independent from Onyx beacons we were looking for an alternative app. Several apps were considered:
 
 Google Chrome
 - For Android devices, physical web needs to be activated in privacy settings. Furthermore, a web-bluetooth needs to be activated at [chrome://flags/#enable-web-bluetooth](chrome://flags/#enable-web-bluetooth). Beacons can then be found at [chrome://physical-web](chrome://physical-web) on Android devices.
@@ -167,7 +167,7 @@ BeaconScanner
 - Works great on Android devices.
 - **Issue:** No app available for iOS devices.
 
-Onyx Beacon
+Onyx beacon
 - Beacons can be found on both operating systems, but the link provided by the beacon is not clickable. App is intended as a configuration tool for the beacons and not for service discovery.
 
 estimote
