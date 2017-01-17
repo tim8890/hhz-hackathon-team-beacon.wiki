@@ -51,21 +51,23 @@ A list of hardware and software used in this projects is shown in the following.
 # Implementation
 ## Development process
 ### Setup of the controller (Raspberry Pi 3)
-- Install Raspbian Jessie Lite (Kernel 4.4) on Raspberry Pi 3
-- Enable SSH access by creating an empty file titled `ssh` in root directory (/boot) of Raspberry Pi 3
-- Connect Raspberry Pi 3 via LAN (and configure WLAN via SSH)
+- Install Raspbian Jessie Lite (Kernel 4.4) on Raspberry Pi 3.
+- Enable SSH access by creating an empty file titled `ssh` in root directory (/boot) of Raspberry Pi 3.
+- Connect Raspberry Pi 3 via LAN (and configure WLAN via SSH).
 
 `ssh pi@raspberrypi` (use IP alternatively)
+
+
 `sudo nano /etc/wpa_supplicant/wpa_supplicant.conf`
 
-- Enter SSID and PSK as follows
+- Enter SSID and PSK as follows:
 ```
 network={
     ssid="MySSID"
     psk="MyWifiPassword"
 }
 ```
-- Reboot Raspberry Pi 3
+- Reboot Raspberry Pi 3.
 
 `sudo reboot`
 
@@ -73,11 +75,11 @@ network={
 
 **Issue:** There is no static IP address for the Raspberry Pi as a DHCP server with IP leasing is used.
 
-- Expand file system and set timezone to 'Berlin' and keyboard layout to Generic 105-German in internationalization settings
+- Expand file system and set timezone to 'Berlin' and keyboard layout to Generic 105-German in internationalization settings.
 
 `sudo raspi-config`
 
-- Install Home Assistant on Raspberry Pi 3
+- Install Home-Assistant on Raspberry Pi 3.
 
 ```
 wget -Nnv https://raw.githubusercontent.com/home-assistant/fabric-home-assistant/master/hass_rpi_installer.sh && chown pi:pi hass_rpi_installer.sh && bash hass_rpi_installer.sh
