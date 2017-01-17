@@ -8,6 +8,10 @@ A sensor network as part of an IoT architecture should be implemented and beacon
 
 Easy maintainability, stability as well as scalability are of highest importance. The system can be extended by further components as well as automation rules triggering the actors upon sensor events or sending notifications.
 
+The value proposition is visualized in the following canvas:
+
+![Value Proposition Canvas](https://raw.githubusercontent.com/tim8890/hhz-hackathon-team-beacon/master/Value%20Proposition%20Canvas.PNG)
+
 # Organization
 The team consisted of the following team members:
 
@@ -122,7 +126,7 @@ wget -Nnv https://raw.githubusercontent.com/home-assistant/fabric-home-assistant
 - Type `exit` to logout the homeassistant user and return to the pi user. The home-assistant service can be restarted via `sudo service 
 home-assistant restart` as pi user or via the Services menu of Home-Assistant.
 
-## Configuration of beacons
+## Configuration of service discovery
 
 In our first approach we used Onyx beacons for service discovery but later we found out that implementing Estimote beacons is much easier. Although both beacons support the Eddystone protocol, Android users were only able to find Onyx beacons using the official Onyx beacon app and Google Chrome. However, for Android users it is not possible to configure the beacons or update the firmware.
 
@@ -177,17 +181,13 @@ PHY.net
 ### Conclusion
 - We recommend to use Physical Web on iOS devices and BeaconScanner on Android devices based on our experiences with the apps.
 
-# Ideas (not implemented)
-
-## Custom-built apps using SDKs
+### Custom-built apps using SDKs (not implemented)
 
 Instead of using existing apps, it is possible to build custom apps if special requirements need to be fulfilled. This allows for a higher independency and flexibility which is needed in order to implement complex use-cases (especially in the business context). A major benefit of a custom built app would be the notification feature which can be triggered upon entering the proximity of the beacons. However, due to the limited time of this hackathon, the development of such an app was out of scope. For our MVP we think that the use of existing apps suffices.
 
 # Presentation
 
-# Documentation
-
-## IoT Design Methods
+# IoT Design Methods
 - Invisibility: sensor network is not visible, no user interaction is needed
 - Manual override: not applicable in this case
 - Feedback: sensor data can be monitored using the web UI
@@ -195,10 +195,6 @@ Instead of using existing apps, it is possible to build custom apps if special r
 
 - Document used technologies? (WLAN,...)
 
-## Classification to IoT Architecture
+# Classification to IoT Architecture
 
 - Ad hoc?
-
-## Value Proposition
-
-![Value Proposition Canvas](https://raw.githubusercontent.com/tim8890/hhz-hackathon-team-beacon/master/Value%20Proposition%20Canvas.PNG)
