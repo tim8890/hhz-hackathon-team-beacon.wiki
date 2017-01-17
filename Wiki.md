@@ -124,7 +124,7 @@ home-assistant restart` as pi user or via the Services menu of Home-Assistant.
 
 ## Beacons
 
-In our first approach we used Onyx Beacons for service discovery but later we found out that implementing Estimote beacons is much easier. Although both beacons support the Eddystone protocol, Android users were not able to find the Onyx beacons using several different apps.
+In our first approach we used Onyx Beacons for service discovery but later we found out that implementing Estimote beacons is much easier. Although both beacons support the Eddystone protocol, Android users were only able to find Onyx beacons using the official Onyx beacon app.
 
 ### Onyx Beacon
 
