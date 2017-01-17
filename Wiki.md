@@ -153,7 +153,7 @@ In our first approach we used Onyx Beacons for service discovery but later we fo
 - Due to the missing functionality of Onyx Beacon App on Android devices and to be independent from Onyx beacons we were looking for an alternative app. Several apps were considered:
 
 Google Chrome
-- For Android devices, physical web needs to be activated in privacy settings. Furthermore, a web-bluetooth needs to be activated at [chrome://flags/#enable-web-bluetooth](chrome://flags/#enable-web-bluetooth). Beacons can then be found at [chrome://physical-web](chrome://physical-web) on android devices.
+- For Android devices, physical web needs to be activated in privacy settings. Furthermore, a web-bluetooth needs to be activated at [chrome://flags/#enable-web-bluetooth](chrome://flags/#enable-web-bluetooth). Beacons can then be found at [chrome://physical-web](chrome://physical-web) on Android devices.
 - **Issue:** Beacons could not be found on iOS devices.
 
 PHY.net
