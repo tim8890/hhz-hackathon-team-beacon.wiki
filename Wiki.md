@@ -181,30 +181,25 @@ PHY.net
 
 # Ideas (not implemented)
 
-## Self-Development (app) 
-Pro: 
-- Independency
-- Implementation of complex use-cases possible 
+## Custom-built apps using SDKs
 
-Contra: 
-- Costs
-- High-effort to develop and maintain the application
-- Beacons might dissapper from the market
-- Implemetation with other apps works
-
-Conclusion: 
-- No need for a self-developed app
+Instead of using existing apps, it is possible to build custom apps if special requirements need to be fulfilled. This allows for a higher independency and flexibility which is needed in order to implement complex use-cases (especially in the business context). A major benefit of a custom built app would be the notification feature which can be triggered upon entering the proximity of the beacons. However, due to the limited time of this hackathon, the development of such an app was out of scope. For our MVP we think that the use of existing apps suffices.
 
 # Presentation
 
----
-
-ab hier Bezug zur Vorlesung
-
 # Documentation
 
-# IoT Design Methods
+## IoT Design Methods
+- Invisibility: sensor network is not visible, no user interaction is needed
+- Manual override: not applicable in this case
+- Feedback: sensor data can be monitored using the web UI
 
-# Classification to IoT Architecture
 
-# Value Proposition
+- Document used technologies? (WLAN,...)
+
+## Classification to IoT Architecture
+
+- Ad hoc?
+
+## Value Proposition
+
