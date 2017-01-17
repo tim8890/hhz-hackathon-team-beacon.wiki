@@ -124,11 +124,13 @@ home-assistant restart` as pi user or via the Services menu of Home-Assistant.
 
 ## Beacons
 
+In our first approach we used Onyx Beacons for service discovery but later we found out that implementing Estimote beacons is much easier. Although both beacons support the Eddystone protocol, Android users were not able to find the Onyx beacons using several different apps.
+
 ### Onyx Beacon
 
 #### Configuration of Onyx Beacons
 
-- Registration for the 'beacon management CMS' on the website connect.onyxbeacon.com.
+- Register on the website connect.onyxbeacon.com.
 - Add a new 'iBeacon' with major and minor numbers which can be found on the beacon.
 - Download the Onyx Beacon app on mobile device and activate bluetooth.
 - Update the firmware on the Onyx Beacon in order to support Eddystone protocol using the Onyx Beacon app (at least         version 4.0.5).
