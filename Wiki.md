@@ -1,4 +1,4 @@
-##### Table of Contents  
+# Table of contents  
 [Project goal](#project-goal)  
 [Service design](#service-design)  
 [Organization](#organization)  
