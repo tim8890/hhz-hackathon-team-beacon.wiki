@@ -208,10 +208,6 @@ If there really was no need for an app users might feel violated in their privac
 
 Instead of using existing apps, it is possible to build custom apps if special requirements need to be fulfilled. This allows for a higher independency and flexibility which is needed in order to implement complex use-cases (especially in the business context). A major benefit of a custom built app would be the notification feature which can be triggered upon entering the proximity of the beacons. However, due to the limited time of this hackathon, the development of such an app was out of scope. For our MVP we think that the use of existing apps suffices.
 
-# Presentation
-
-...
-
 # IoT Methods
 
 ## Living Lab
@@ -240,3 +236,7 @@ Due to the limited scope of our hackathon there are a few open items remaining:
 - Fit in other sensors to measure CO2, air pressure, motion, dust, gas or other environmental conditions.
 - Integrate heater, AC, alarms, lights etc. into the sensor network.
 - Find a way to access beacons via webbrowser on notebooks, MacBooks, PCs etc. (non smart devices).
+
+# Presentation
+
+Our final presentation can be found in the [repository](https://github.com/tim8890/hhz-hackathon-team-beacon/blob/master/2017-01_IoT_Project_Beaon.pptx).
