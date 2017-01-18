@@ -1,3 +1,13 @@
+##### Table of Contents  
+[Project goal](#project-goal)  
+[Service design](#server-design)  
+[]()
+[]()
+[]()
+[]()
+
+## Headers
+
 # Project goal
 
 A service utilizing beacon technology providing additional value for students and lecturers at [Herman Hollerith Centre](http://www.hhz.de/home/) shall be designed and a MVP implemented.
@@ -191,7 +201,11 @@ Instead of using existing apps, it is possible to build custom apps if special r
 
 # Presentation
 
-# Living Lab
+...
+
+# IoT Methods
+
+## Living Lab
 
 As our projects should be part of a living lab we followed the living lab process.
 
@@ -200,7 +214,9 @@ As our projects should be part of a living lab we followed the living lab proces
 - Experimentation: The MVP was implemented in room 125 at [HHZ](http://www.hhz.de/home/) as a living lab.
 - Evaluation: After the experimentation phase (e.g. one month) evaluation is possible as part of a workshop with students and lectures - and coffee.
 
-# IoT Design Principles
+## IoT Design Principles
+
+Designing an IoT architecture we followed the design principles stated in the IoT lecture:
 
 - Invisibility: The sensor network is not visible and no user interaction is needed.
 - Manual override: A manual override is neither applicable nor necessary in this case.
