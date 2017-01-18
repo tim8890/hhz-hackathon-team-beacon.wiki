@@ -108,6 +108,7 @@ wget -Nnv https://raw.githubusercontent.com/home-assistant/fabric-home-assistant
 **Note:** For the DHT22 sensor to properly work the modified DHT-Library has to be imported as referenced in the [MySensors doc](https://www.mysensors.org/build/humidity).
 
 In the following picture the implementation of the sensor network is shown.
+
 ![Hardware](https://raw.githubusercontent.com/tim8890/hhz-hackathon-team-beacon/master/Hardware.png)
 
 ### Configuration of Home-Assistant
