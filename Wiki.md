@@ -123,8 +123,7 @@ In the following picture the implementation of the sensor network is shown.
 **Issue:** With the wrong baudrate configured, an error like `mysensors.mysensors: Error decoding message from gateway, probably received bad byte.` might occur. It has to be ensured that the baudrate set up in the Arduino sketch matches the baudrate configured in the MySensors section of Home-Assistant. 
 
 After configuration the user interface is available as shown below. Later, the link to this user interface will be provided using the beacon technology.
-
-![Home Assistant](https://raw.githubusercontent.com/tim8890/hhz-hackathon-team-beacon/master/Home%20Assistant.jpg)
+<img src="https://raw.githubusercontent.com/tim8890/hhz-hackathon-team-beacon/master/Home%20Assistant.jpg" width="700">
 
 ### General commands
 - Change to homeassistant user:
