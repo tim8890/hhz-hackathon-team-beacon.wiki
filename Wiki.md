@@ -126,7 +126,7 @@ In the following picture the implementation of the sensor network is shown.
 
 After configuration the user interface is available as shown below. Later, the link to this user interface will be provided using the beacon technology.
 
-<img src="https://raw.githubusercontent.com/tim8890/hhz-hackathon-team-beacon/master/Home%20Assistant.jpg" width="350">
+<img src="https://raw.githubusercontent.com/tim8890/hhz-hackathon-team-beacon/master/App.png" width="350">
 
 ### General commands
 - Change to homeassistant user:
