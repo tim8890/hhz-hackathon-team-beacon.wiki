@@ -1,10 +1,11 @@
 ##### Table of Contents  
 [Project goal](#project-goal)  
 [Service design](#server-design)  
-[]()
-[]()
-[]()
-[]()
+[Organization](#organization)
+[MVP](#mvp)
+[Architecture](#architecture)
+[Implementation](#implementation)
+[IoT Methods](#iot-methods)
 
 ## Headers
 
@@ -41,7 +42,7 @@ By using an app on a mobile device, every student and lecturer has the opportuni
 
 Instead of equipping all rooms of Herman Hollerith Centre we apply it in room 125 for MVP.
 
-# Architecture (HW & SW)
+# Architecture
 <img src="https://raw.githubusercontent.com/tim8890/hhz-hackathon-team-beacon/master/Architecture.png" width="700">
 
 ## Explanation
