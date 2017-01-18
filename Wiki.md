@@ -46,7 +46,7 @@ Instead of equipping all rooms of Herman Hollerith Centre we apply it in room 12
 <img src="https://raw.githubusercontent.com/tim8890/hhz-hackathon-team-beacon/master/Architecture.png" width="700">
 
 ## Explanation
-Our sensor network is built upon the proprietary MySensors open source platform following an **Internet-of-Your-Things** (IoYT) paradigm where sensor data is kept private in the first instance. The network topology consists of four elements: **Sensor node**, **Gateway**, **Repeater node** and **Controller**. Sensor nodes send their information to a Gateway which then forwards it to a Controller via common protocols and interfaces like Ethernet, Serial or MQTT (in our case we use the serial port). Being a proprietary protocol using the 2.4 Ghz radio frequency band, MySensors requires a Gateway. The communication is bidirectional - in case actors are controlled. Additionally Repeater nodes can be used to extend the sensor network. The continuous data exchange is rendered possible by using radio modules. 
+Our sensor network is built upon the proprietary MySensors open source platform following an **Internet-of-Your-Things** (IoYT) paradigm where sensor data is kept private in the first instance. The network topology consists of four elements: **Sensor node**, **Gateway**, **Repeater node** and **Controller**. Sensor nodes consist of a temperature and a humidity sensor serving as sensors for smart objects. They send their information to a Gateway which then forwards it to a Controller via common protocols and interfaces like Ethernet, Serial or MQTT (in our case we use the serial port). Being a proprietary protocol using the 2.4 Ghz radio frequency band, MySensors requires a Gateway. The communication is bidirectional - in case actors are controlled. Additionally Repeater nodes can be used to extend the sensor network. The continuous data exchange is rendered possible by using radio modules. 
 
 Each node has a unique sensorId that is used to address it. This sensorId can either be assigned in the sketch or later by the Controller. When booting up a sensor, it will send out a 'Find-Me'-Message in order to be discovered by the Gateway (always sensorId 0). It connects to the nearest Gateway or Repeater node and repeats this procedure if the connection is lost - making it self-healable.
 
@@ -167,6 +167,7 @@ In our first approach we used Onyx beacons for service discovery but later we fo
 
 ### Conclusion
 - If you consider buying beacons, we recommend to buy the Estimote beacons because the usability and configuration is much easier. Furthermore, Estimote beacons are working with Android and iOS devices.
+- **Issue:** Batteries of Estimote beacons can not be changed (they will only last 1-2 years).
 
 ### Service discovery using beacons
 
@@ -232,3 +233,9 @@ Designing an IoT architecture we followed the design principles stated in the Io
 
 # Outlook
 
+Due to the limited scope of our hackathon there are a few open items remaining:
+- Development of a custom-built app for [HHZ](http://www.hhz.de/home/) to enable more complex use cases (e.g. sending of push notifications).
+- Equip other rooms with sensors.
+- Fit in other sensors to measure CO2, air pressure, motion, dust, gas or other environmental conditions.
+- Integrate heater, AC, alarms, lights etc. into the sensor network.
+- Find a way to access beacons via webbrowser on notebooks, MacBooks, PCs etc. (non smart devices).
