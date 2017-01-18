@@ -7,6 +7,8 @@
 [Implementation](#implementation)  
 [IoT Methods](#iot-methods)  
 
+<img src="https://raw.githubusercontent.com/tim8890/hhz-hackathon-team-beacon/master/Problems.png" width="700">
+
 # Project goal
 
 A service utilizing beacon technology providing additional value for students and lecturers at [Herman Hollerith Centre](http://www.hhz.de/home/) shall be designed and a MVP implemented.
