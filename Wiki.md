@@ -35,13 +35,13 @@ Instead of equipping all rooms of Herman Hollerith Centre we apply it in room 12
 <img src="https://raw.githubusercontent.com/tim8890/hhz-hackathon-team-beacon/master/Architecture.png" width="700">
 
 ## Explanation
-Our sensor network is built upon the proprietary MySensors open source platform following an **Internet-of-Your-Things** (IoYT) paradigm where sensor data is kept private in the first instance. The network topology consists of four elements: **Sensor node**, **Gateway**, **Repeater node** and **Controller**. Sensor nodes send their information to a Gateway which then forwards it to a Controller. Being a proprietary protocol, MySensors requires a Gateway. The communication is bidirectional - in case actors are controlled. Additionally Repeater nodes can be used to extend the sensor network. The continuous data exchange is rendered possible by using radio modules. 
+Our sensor network is built upon the proprietary MySensors open source platform following an **Internet-of-Your-Things** (IoYT) paradigm where sensor data is kept private in the first instance. The network topology consists of four elements: **Sensor node**, **Gateway**, **Repeater node** and **Controller**. Sensor nodes send their information to a Gateway which then forwards it to a Controller via common protocols and interfaces like Ethernet, Serial or MQTT (in our case we use the serial port). Being a proprietary protocol using the 2.4 Ghz radio frequency band, MySensors requires a Gateway. The communication is bidirectional - in case actors are controlled. Additionally Repeater nodes can be used to extend the sensor network. The continuous data exchange is rendered possible by using radio modules. 
 
 Each node has a unique sensorId that is used to address it. This sensorId can either be assigned in the sketch or later by the Controller. When booting up a sensor, it will send out a 'Find-Me'-Message in order to be discovered by the Gateway (always sensorId 0). It connects to the nearest Gateway or Repeater node and repeats this procedure if the connection is lost - making it self-healable.
 
 Further every sensor has child-sensor nodes that are determined in the sensor sketch. For example there is a sensor (`sensor.hhz_1_X`) with sensorId **1** measuring temperature and humidity. These measurements are carried out by its child-sensor nodes, e.g. **0** for temperature (`sensor.hhz_1_0`) and **1** for humidity (`sensor.hhz_1_1`).
 
-Access to the Controller's web interface is provided via the beacon's Eddystone URL.
+Access to the Controller's web interface is provided via the beacon's Eddystone URL. Communication between users' devices and the controller is realized via WiFi. The beacons on the other hand communicate using Bluetooth Low Energy (BLE) technology.
 
 A list of hardware and software used in this projects is shown in the following.
 
@@ -191,14 +191,17 @@ Instead of using existing apps, it is possible to build custom apps if special r
 
 # Presentation
 
-# IoT Design Methods
-- Invisibility: sensor network is not visible, no user interaction is needed
-- Manual override: not applicable in this case
-- Feedback: sensor data can be monitored using the web UI
+# Living Lab
 
+As our projects should be part of a living lab we followed the living lab process.
 
-- Document used technologies? (WLAN,...)
+- Co-Creation: Given the idea of beacons for location based services we discussed possible value propositions for lecturers and students at [HHZ](http://www.hhz.de/home/) in order to improve the working and learning environment. Starting with an empty Value Proposition Canvas we collected pains and brainstormed how to possibly relieve them.  
+- Exploration: At this point we discussed and set up our MVP.
+- Experimentation: The MVP was implemented in room 125 at [HHZ](http://www.hhz.de/home/) as a living lab.
+- Evaluation: After the experimentation phase (e.g. one month) evaluation is possible as part of a workshop with students and lectures - and coffee.
 
-# Classification to IoT Architecture
+# IoT Design Principles
 
-- Ad hoc?
+- Invisibility: The sensor network is not visible and no user interaction is needed.
+- Manual override: A manual override is neither applicable nor necessary in this case.
+- Feedback: Sensor data can be monitored using the web UI accessed via beacons.
