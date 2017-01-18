@@ -234,7 +234,8 @@ Designing an IoT architecture we followed the design principles stated in the Io
 # Outlook
 
 Due to the limited scope of our hackathon there are a few open items remaining:
-- Development of a custom-built app for [HHZ](http://www.hhz.de/home/) to enable more complex use cases (e.g. sending of push notifications).
+- Develop a custom-built app for [HHZ](http://www.hhz.de/home/) to enable more complex use cases (e.g. sending of push notifications).
+- Implement automation rules, e.g. 'set thermostat to 22 °C if room is occupied'.
 - Equip other rooms with sensors.
 - Fit in other sensors to measure CO2, air pressure, motion, dust, gas or other environmental conditions.
 - Integrate heater, AC, alarms, lights etc. into the sensor network.
