@@ -1,13 +1,17 @@
 ##### Table of Contents  
 [Project goal](#project-goal)  
-[Service design](#server-design)  
-[Organization](#organization)
-[MVP](#mvp)
-[Architecture](#architecture)
-[Implementation](#implementation)
-[IoT Methods](#iot-methods)
 
-## Headers
+[Service design](#service-design)  
+
+[Organization](#organization)
+
+[MVP](#mvp)
+
+[Architecture](#architecture)
+
+[Implementation](#implementation)
+
+[IoT Methods](#iot-methods)
 
 # Project goal
 
