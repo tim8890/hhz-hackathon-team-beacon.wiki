@@ -140,7 +140,7 @@ In our first approach we used Onyx beacons for service discovery but later we fo
 - Change protocol from 'iBeacon' to 'Eddystone URL'. Make sure that protocol actually changed to 'Eddystone' and not reverted back to 'iBeacon'.
 - **Issue:** Several retries were needed in order to change the protocol. App seems to be buggy.
 - Insert the URL which refers to the mysensors platform in the field 'URL'.
-- **Issue:** URL must start with 'https:' and must not contain more than 17 characters. We used a link shortener.
+- **Issue:** URL must start with 'https:' and must not contain more than 17 characters. Therfore we used the link shortener [bit.ly](https://bitly.com/).
 
 ### Configuration of Estimote beacons
 - Register on estimote.com to buy Estimote beacons (the ownership rights are automatically assigned to the purchaser).
