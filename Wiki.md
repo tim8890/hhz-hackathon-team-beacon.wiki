@@ -240,3 +240,7 @@ Due to the limited scope of our hackathon there are a few open items remaining:
 # Presentation
 
 Our final presentation can be found in the [repository](https://github.com/tim8890/hhz-hackathon-team-beacon/blob/master/2017-01_IoT_Project_Beaon.pptx).
+
+### Remarks
+
+The current password for pi is ``hackathon2016``.
